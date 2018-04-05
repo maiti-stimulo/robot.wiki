@@ -1,4 +1,5 @@
 Bones Carlos,
+
 He batejat el robot com a **Grasshooper**, degut a que ara tambè saltarà :)
 
 Adjunto BOM inicial.
