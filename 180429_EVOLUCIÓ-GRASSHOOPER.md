@@ -6,5 +6,5 @@ Modificacions:
 
 3_ Ubicació d'una càmera central i tres LEDs a l'estructura de les pales per a poder controlar la posició d'aquestes.
 
-
+<img src="https://github.com/maiti-stimulo/robot/blob/master/images/warning.png" width="48">
 
