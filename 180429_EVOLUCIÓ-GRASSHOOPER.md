@@ -8,3 +8,5 @@ Modificacions:
 
 <img src="https://github.com/maiti-stimulo/robot/tree/master/images/180427_wip_01.png">
 
+https://github.com/maiti-stimulo/robot/tree/master/images/180427_wip_01.png
+
