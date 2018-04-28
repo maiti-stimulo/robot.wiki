@@ -10,5 +10,5 @@ Modificacions:
 
 <img src="https://github.com/maiti-stimulo/robot/tree/master/images/180427_wip_01.jpg">
 
-
+![](https://github.com/maiti-stimulo/robot/blob/master/images/grasshopper_settings.jpg)
 
