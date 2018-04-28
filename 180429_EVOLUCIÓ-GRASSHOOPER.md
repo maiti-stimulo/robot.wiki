@@ -8,7 +8,12 @@ Modificacions:
 
 ![](https://github.com/maiti-stimulo/robot/blob/master/images/180427_wip_01.JPG)
 
-4_ vistes generals
+4_ vistes generals.
+
+![]https://github.com/maiti-stimulo/robot/blob/master/images/180427_wip_02.JPG)
+
+TEMES PENDENTS:
+piping, adaptar components electrònics con el controlador del motor, contador de revolucions
 
 
 
