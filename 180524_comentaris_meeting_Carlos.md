@@ -13,7 +13,7 @@
 
 ****Replantejar distribució dels components.****
 
-1_ reduir de 3 a 2 motors la plateforma esfèrica.
+1_ reduir de 3 a 2 motors la plataforma esfèrica.
 
 2_ passar de 3 bateries a 1 i colocar-la en l'espai del motor eliminat.
 
