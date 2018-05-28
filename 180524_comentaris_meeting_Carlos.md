@@ -10,6 +10,8 @@
 
 6_ els motors de la plataforma esfèrica floten massa, rigiditzar estructura.
 
+7_ Rodes, motors i bateries haurien d'esser el 80% del pes del robot
+
 
 ****Replantejar distribució dels components.****
 
